@@ -1,5 +1,3 @@
-# DOM-Based Stored Cross-Site Scripting (XSS)[1]
-
 Hey there!
 First of all the badge is amazing 🎉
 
