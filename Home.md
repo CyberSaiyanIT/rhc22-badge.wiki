@@ -1,6 +1,6 @@
 Welcome to the rhc22-badge wiki!
 
-* If you coded a firmware mod, please open an issue, we will be happy to link you repository here
+* If you coded a firmware mod, please open an issue, we will be happy to link your repository here
 * If you hacked the badge's hardware, please open an issue, we will be happy to link your hack wiki here
 * If you want to report a bug/vulnerability report, please open an issue. 
 
